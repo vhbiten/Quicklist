@@ -1,0 +1,25 @@
+form {
+    width: 100%;
+    display: flex;
+    justify-content: left;
+    gap: 1rem;
+    margin-top: 2.75rem;
+}
+
+form input {
+    width: 90%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--border-primary);
+    border-radius: 0.75rem;
+    
+    
+    font: var(--tx-paragraph);
+    background: var(--bg-color-secondary);
+    color: var(--content-primary);
+    outline-color: var(--color-brand);
+}
+
+form input::placeholder {
+    color: var(--content-tertiary);
+}
+

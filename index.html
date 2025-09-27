@@ -13,9 +13,26 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="logo">
-        <img src="assets/CartList_logo.png" alt="">
-        <span>CartList</span>
+    <div class="container">
+        <div class="logo">
+            <img src="assets/CartList_logo.png" alt="">
+            <span>CartList</span>
+        </div>
+
+        <div class="title">
+            <h1>Compras da semana</h1>
+        </div>
+
+        <form>
+            <input type="text" placeholder="Adicione um novo item" />
+            <button type="submit" onclick="addItem(event)">Adicionar</button>
+        </form>
+
+        <ul class="item-list">
+            
+        </ul>
+        
     </div>
+    <script src="scripts.js"></script>
 </body>
 </html>

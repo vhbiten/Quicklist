@@ -1,0 +1,7 @@
+.title {
+    width: 100%;
+    align-items: left;
+    color: var(--content-primary);
+    margin-top: 6rem;
+    margin-bottom: 1rem;
+}

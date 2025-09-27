@@ -3,6 +3,7 @@
     padding: 0;
     font: inherit;
     -webkit-font-smoothing: antialiased;
+
 }
 
 :root {
@@ -26,13 +27,6 @@
     --tx-link: 500 0.875rem/1rem var(--ff-base);
 }
 
-body {
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    min-height: 100vh;
-}
-
 .title {
     font: var(--tx-title);
 }
@@ -47,4 +41,10 @@ body {
 
 .link {
     font: var(--tx-link);
+}
+
+body {
+    max-width: 40rem;
+    background: var(--bg-color-primary);
+    margin: 2rem auto;
 }

@@ -1,2 +1,8 @@
 @import url(global.css);
+@import url(index.css);
+@import url(title.css);
 @import url(logo.css);
+@import url(button.css);
+@import url(form.css);
+@import url(container.css);
+@import url(itens.css);

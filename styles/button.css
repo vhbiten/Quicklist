@@ -1,0 +1,15 @@
+button {
+    width: 30%;
+    background-color: var(--color-brand);
+    border-radius: 1rem;
+    font: var(--tx-label);
+    cursor: pointer;
+    padding: 0.75rem 1.5rem;
+    color: var(--always-white);
+    border: none;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: var(--color-brand-hover);
+}
