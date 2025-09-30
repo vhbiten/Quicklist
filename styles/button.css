@@ -1,4 +1,4 @@
-button {
+.add-btn {
     width: 30%;
     background-color: var(--color-brand);
     border-radius: 1rem;
@@ -12,4 +12,11 @@ button {
 
 button:hover {
     background-color: var(--color-brand-hover);
+}
+
+@media (max-width: 400px) {
+    .add-btn {
+        
+        width: 100%;
+    }
 }

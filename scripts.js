@@ -2,6 +2,7 @@ function addItem(event) {
     event.preventDefault();
     let input = document.querySelector('input[type="text"]').value
     
+    if (input.trim() === "") return;
 
     const li = document.createElement('li');
 
